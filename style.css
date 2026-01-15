@@ -1,0 +1,30 @@
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;}
+
+
+
+html {
+ font-size: 62.5%;
+}
+
+
+
+footer {
+    color: white;
+}
+
+#container {
+    display: grid;
+    grid-template-columns: 10% 10% 10% 10% 10% 10% 10% 10% 10% 10%;
+    grid-template-rows: auto auto auto auto auto auto auto auto auto auto auto auto;
+    row-gap: 10px;
+    column-gap: 1px;
+    height: 2000px;
+    justify-content: center;
+   
+}
+
+#container > div {
+    text-align: center;
+}
